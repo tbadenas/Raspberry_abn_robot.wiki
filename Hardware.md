@@ -2,4 +2,4 @@
 
 Raspberry model B  
 Wireless Keyboard Logitech with USB dongle  
-Wi-Fi USB dongle 
+150 Mbps general Mini Wi-Fi N USB adapter dongle 
