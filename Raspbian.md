@@ -1,6 +1,6 @@
 # Raspbian preparation
 
-Necessary files in folder /software_needed
+Necessary files in folder **/software_needed**
 
 **RASPBIAN JESSIE** Download from https://www.raspberrypi.org/downloads/raspbian/    
 
