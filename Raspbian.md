@@ -10,9 +10,9 @@ Overclock High 1000 Mhz / GPU memory 128
 **sudo apt-get update**  
 **sudo apt-get upgrade**   
 Install gedit **sudo apt-get install gedit** 
-Install remote access (pending)   
+**Install remote access (pending)   **
 **Install OpenCV 3.0** following tutorial http://www.pyimagesearch.com/2015/10/26/how-to-install-opencv-3-on-raspbian-jessie/   
-Skipping the part about virtual Python environment use    
+Skipping the part about virtual Python environment use, git installation (already in distribution)    
 Necessary because of Jessie, Python 3.0 & last OpenCV version combination   
   
 
