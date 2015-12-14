@@ -6,11 +6,14 @@ Necessary files in folder **/software_needed**
 SD image installation in SD Card with USB connector and software **ApplePI-Baker** from mac (version El Capitan)   
 Configure hostname, keyboard settings, wifi, localisation   
 Overclock High 1000 Mhz / GPU memory 128   
-
+**sudo raspi-config** to extend SD card capacity beyond default 2GB to all SD card capacity (taking user partition)
 **sudo apt-get update**  
-**sudo apt-get upgrade**
+**sudo apt-get upgrade**   
 Install gedit **sudo apt-get install gedit** 
-Install remote access (pending)   ç 
-Install OpenCV 3.0 following tutorial http://www.pyimagesearch.com/2015/10/26/how-to-install-opencv-3-on-raspbian-jessie/   
+Install remote access (pending)   
+**Install OpenCV 3.0** following tutorial http://www.pyimagesearch.com/2015/10/26/how-to-install-opencv-3-on-raspbian-jessie/ 
+Skipping the part about virtual Python environment use    
+Necessary because of Jessie, Python 3.0 & last OpenCV version combination   
+  
 
 
