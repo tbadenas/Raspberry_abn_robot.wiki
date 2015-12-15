@@ -17,8 +17,9 @@ Necessary because of Jessie, Python 3.0 & last OpenCV version combination
 **Install ROS Indigo in Raspbian**   
 Following tutorial http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Indigo%20on%20Raspberry%20Pi  
 Tip: "checkinstall not found" message --> sudo aptitude install checkinstall   
-**Install remote access (pending)**
+**Install remote access (pending)**  
+**Install Gazebo 5 for Debian (pending)** --> http://gazebosim.org/tutorials?tut=install_other_linux&ver=5.0&cat=install  
+
 
  
   
-
