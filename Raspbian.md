@@ -16,7 +16,7 @@ Remove LibreOffice --> http://askubuntu.com/questions/180403/how-to-uninstall-li
 Skipping the part about virtual Python environment use, git installation (already in distribution)    
 Necessary because of Jessie, Python 3.0 & last OpenCV version combination   
 **Install ROS Indigo in Raspbian**   
-Following tutorial  http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Indigo%20on%20Raspberry%20Pi  
+Following tutorial http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Indigo%20on%20Raspberry%20Pi  
 Tip: "checkinstall not found" message --> sudo aptitude install checkinstall   
 
  
