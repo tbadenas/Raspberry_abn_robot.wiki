@@ -14,6 +14,7 @@ Install gedit **sudo apt-get install gedit**
 **Install OpenCV 3.0** following tutorial http://www.pyimagesearch.com/2015/10/26/how-to-install-opencv-3-on-raspbian-jessie/   
 Skipping the part about virtual Python environment use, git installation (already in distribution)    
 Necessary because of Jessie, Python 3.0 & last OpenCV version combination   
+**Install ROS Indigo in Raspbian**   
+Following tutorial  http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Indigo%20on%20Raspberry%20Pi   
   
-
 
