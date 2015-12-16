@@ -14,12 +14,12 @@ Remove LibreOffice --> http://askubuntu.com/questions/180403/how-to-uninstall-li
 **Install OpenCV 3.0** following tutorial http://www.pyimagesearch.com/2015/10/26/how-to-install-opencv-3-on-raspbian-jessie/   
 Skipping the part about virtual Python environment use, git installation (already in distribution)    
 Necessary because of Jessie, Python 3.0 & last OpenCV version combination   
-Backup with ApplePi-Baker:  _**bkp_after_OpenCV.zip  **_ 
+Backup with ApplePi-Baker: _**bkp_after_OpenCV.zip**_   
 **Install ROS Indigo in Raspbian**   
 Following tutorial http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Indigo%20on%20Raspberry%20Pi  
 Issue: "checkinstall not found" message --> sudo aptitude install checkinstall   
 Free space check  --> **df -Bm **  --> about 8GB   
-Backup with ApplePi-Baker: _**bkp_after_ROS.zip**_     
+Backup with ApplePi-Baker: _**bkp_after_ROS.zip**_   
 **Install remote access (pending)**  
 **Install Gazebo 5 for Debian (pending)** --> http://gazebosim.org/tutorials?tut=install_other_linux&ver=5.0&cat=install  
 
