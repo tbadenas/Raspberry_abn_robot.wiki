@@ -23,7 +23,7 @@ Issue: before compile ROS increase SWAP size from 100 to 1024 in /var/swap (SD c
 --> sudo gedit /etc/dphys-swapfile --> CONF_SWAPFILE=1024 & reboot  
 Free space check  --> **df -Bm** about 8GB  
 Backup with ApplePi-Baker: _**bkp_after_ROS.zip**_  
-**Install remote access (pending)**  
+**Install remote access with tightVNC server (pending)**  -> https://www.raspberrypi.org/forums/viewtopic.php?f=49&t=50698  
 **Install Gazebo 5 for Debian (pending)** --> http://gazebosim.org/tutorials?tut=install_other_linux&ver=5.0&cat=install  
 
 
