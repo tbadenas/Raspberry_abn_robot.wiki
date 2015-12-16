@@ -18,6 +18,9 @@ Backup with ApplePi-Baker: _**bkp_after_OpenCV.zip**_
 **Install ROS Indigo in Raspbian**   
 Following tutorial http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Indigo%20on%20Raspberry%20Pi  
 Issue: "checkinstall not found" message --> sudo aptitude install checkinstall   
+Issue: before compile ROS increase SWAP size from 100 to 1024 in /var/swap (SD card)
+--> free -h shows real swap  
+--> sudo gedit /etc/dphys-swapfile --> CONF_SWAPFILE=1024  
 Free space check  --> **df -Bm** about 8GB  
 Backup with ApplePi-Baker: _**bkp_after_ROS.zip**_  
 **Install remote access (pending)**  
