@@ -20,7 +20,7 @@ Following tutorial http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Indigo%20on
 Issue: "checkinstall not found" message --> sudo aptitude install checkinstall   
 Free space check  --> **df -Bm **  --> about 8GB   
 Backup with ApplePi-Baker: bkp_after_ROS.zip   
-**Install remote access (pending)**  
+**Install remote access (pending)  **
 **Install Gazebo 5 for Debian (pending)** --> http://gazebosim.org/tutorials?tut=install_other_linux&ver=5.0&cat=install  
 
 
