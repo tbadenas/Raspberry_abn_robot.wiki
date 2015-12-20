@@ -21,7 +21,7 @@ Issue: "checkinstall not found" message --> sudo aptitude install checkinstall
 Issue: before compile ROS increase SWAP size from 100 to 1024 in /var/swap (SD card)   
 --> free -h shows real swap (100)   
 --> sudo gedit /etc/dphys-swapfile --> CONF_SWAPFILE=1024 & reboot  
-Free space check  --> **df -Bm** about 8GB  
+Free space check  --> **df -Bm** about 9,5GB used  
 Backup with ApplePi-Baker: _**bkp_after_ROS.zip**_  
 **Install remote access with tightVNC server (pending)**  -> https://www.raspberrypi.org/forums/viewtopic.php?f=49&t=50698  
 **Clients list** --> https://help.ubuntu.com/community/VNC/Clients (in mac Finder, Go -> Connect to server)   
