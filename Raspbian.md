@@ -16,7 +16,8 @@ Skipping the part about virtual Python environment use, git installation (alread
 Necessary because of Jessie, Python 3.0 & last OpenCV version combination   
 Backup with ApplePi-Baker: _**bkp_after_OpenCV.zip**_   
 **Install ROS Indigo in Raspbian**   
-Following tutorial http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Indigo%20on%20Raspberry%20Pi  
+Following tutorial http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Indigo%20on%20Raspberry%20Pi   
+Also http://jorgbosman.eu/Robot_Operating_System_on_Raspberry_Pi    
 Issue: "checkinstall not found" message --> sudo aptitude install checkinstall   
 Issue: before compile ROS increase SWAP size from 100 to 1024 in /var/swap (SD card)   
 --> free -h shows real swap (100)   
