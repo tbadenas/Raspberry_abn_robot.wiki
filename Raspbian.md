@@ -24,9 +24,10 @@ Issue: before compile ROS increase SWAP size from 100 to 1024 in /var/swap (SD c
 --> sudo gedit /etc/dphys-swapfile --> CONF_SWAPFILE=1024 & reboot  
 Free space check  --> **df -Bm** about 9,5GB used  
 Backup with ApplePi-Baker: _**bkp_after_ROS.zip**_  
-**Install remote access with tightVNC server (pending)**  -> https://www.raspberrypi.org/forums/viewtopic.php?f=49&t=50698   
+**Install remote access with tightVNC server**  -> https://www.raspberrypi.org/forums/viewtopic.php?f=49&t=50698   
 Hostname -I -> para saber la IP  
-**Clients list** --> https://help.ubuntu.com/community/VNC/Clients -> in mac RealVNC http://www.realvnc.com/download/get/1775/   
+**Clients list** --> https://help.ubuntu.com/community/VNC/Clients  
+In mac RealVNC http://www.realvnc.com/download/get/1775/ -> execute with IP:1   
 **Install Moveit!** --> pending http://moveit.ros.org/install/  
 **Install Gazebo 5 for Debian (pending)** --> http://gazebosim.org/tutorials?tut=install_other_linux&ver=5.0&cat=install  
 
