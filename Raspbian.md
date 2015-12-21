@@ -26,7 +26,7 @@ Free space check  --> **df -Bm** about 9,5GB used
 Backup with ApplePi-Baker: _**bkp_after_ROS.zip**_  
 **Install remote access with tightVNC server (pending)**  -> https://www.raspberrypi.org/forums/viewtopic.php?f=49&t=50698   
 Hostname -I -> para saber la IP  
-**Clients list** --> https://help.ubuntu.com/community/VNC/Clients (in mac Finder, Go -> Connect to server)   
+**Clients list** --> https://help.ubuntu.com/community/VNC/Clients -> in mac RealVNC http://www.realvnc.com/download/get/1775/   
 **Install Moveit!** --> pending http://moveit.ros.org/install/  
 **Install Gazebo 5 for Debian (pending)** --> http://gazebosim.org/tutorials?tut=install_other_linux&ver=5.0&cat=install  
 
