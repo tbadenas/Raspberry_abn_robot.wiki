@@ -28,8 +28,9 @@ Backup with ApplePi-Baker: _**bkp_after_ROS.zip**_
 Hostname -I -> para saber la IP  
 **Clients list** --> https://help.ubuntu.com/community/VNC/Clients  
 In mac RealVNC http://www.realvnc.com/download/get/1775/ -> execute with IP:1   
-**Install Moveit!** --> pending http://moveit.ros.org/install/  
-**Install Gazebo 5 for Debian (pending)** --> http://gazebosim.org/tutorials?tut=install_other_linux&ver=5.0&cat=install  
+**Install Gazebo 5 for Debian (pending)** --> http://gazebosim.org/tutorials?tut=install_other_linux&ver=5.0&cat=install      
+**Install Moveit! (failed)** -> http://moveit.ros.org/install/  -> From source in ros_catkin_ws directory    
+    
 
 
  
