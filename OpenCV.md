@@ -5,9 +5,9 @@ Test webcam following https://www.raspberrypi.org/documentation/usage/webcams/
 Install fswebcam sudo apt-get install fswebcam
 Grab one frame from webcam fswebcam image.jpg  
 **Begin installations with book Practical Python & OpenCV, 2on edition**   
-Install numpy (already installed), scipy, matplotlib and mahotas (similar to OpenCV but easier) with pip (pip install ...)   
+Install numpy (already installed), scipy, matplotlib (already installed) with pip (pip install ...)   
 Install scikit-learn and scikit-image (machine learning library and algorithms) with pip for late use cases  
-**IDE for editing Python --> IDLE3**   
+**IDE for editing Python --> IDLE3** (already installed)    
 **SimpleCV**   
 http://www.instructables.com/id/RasPi-OpenCV-Face-Tracking/step6/Optional-Install-SimpleCv/   
 Cloned from github   
