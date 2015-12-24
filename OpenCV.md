@@ -8,7 +8,7 @@ Grab one frame from webcam fswebcam image.jpg
 Install numpy (already installed), scipy, matplotlib and mahotas (similar to OpenCV but easier) with pip (pip install ...)   
 Install scikit-learn and scikit-image (machine learning library and algorithms) with pip for late use cases  
 **IDE for editing Python --> IDLE3**   
-**SimpleCV**
+**SimpleCV**   
 http://www.instructables.com/id/RasPi-OpenCV-Face-Tracking/step6/Optional-Install-SimpleCv/   
 Cloned from github   
    
