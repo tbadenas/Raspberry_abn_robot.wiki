@@ -1,7 +1,10 @@
-Plug USB WEBCAM Logitech C525
-Test that is recognised with command lsusb
-Begin with book Practical Python & OpenCV, 2on edition
-Install numpy (already installed), scipy, matplotlib and mahotas (similar to OpenCV but easier) with pip (pip install ...)
-Install scikit-learn and scikit-image (machine learning library and algorithms) with pip for late use cases
-
+Plug USB WEBCAM Logitech C525   
+**Tests webcam**  
+Test that is recognised with command lsusb   
+Test webcam following https://www.raspberrypi.org/documentation/usage/webcams/     
+Install fswebcam sudo apt-get install fswebcam
+Grab one frame from webcam fswebcam image.jpg  
+**Begin installations with book Practical Python & OpenCV, 2on edition**   
+Install numpy (already installed), scipy, matplotlib and mahotas (similar to OpenCV but easier) with pip (pip install ...)   
+Install scikit-learn and scikit-image (machine learning library and algorithms) with pip for late use cases  
 
