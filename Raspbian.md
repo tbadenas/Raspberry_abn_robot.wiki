@@ -30,10 +30,8 @@ Hostname -I -> para saber la IP
 In mac RealVNC http://www.realvnc.com/download/get/1775/ -> execute with IP:1   
 **Install Arduino 1.6** -> sudo apt-get install arduino (v.2.1.05)    
 **Install Gazebo 5 for Debian (failed)** --> http://gazebosim.org/tutorials?tut=install_other_linux&ver=5.0&cat=install      
-**Install Moveit! (failed)** -> http://moveit.ros.org/install/  -> From source in ros_catkin_ws directory   
-Create workspace  
-Execute ROS tutorials   
-Install rosserial-arduino   
+**Install Moveit! (failed)** -> http://moveit.ros.org/install/  -> From source in ros_catkin_ws directory 
+**Install iPython**  -> https://ipython.org/ipython-doc/2/install/install.html (execute with iptest)  
 
 
 
